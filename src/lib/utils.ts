@@ -16,3 +16,11 @@ export function formatPercentage(num: number, decimals = 1): string {
   return `${num.toFixed(decimals)}%`
 }
 
+
+
+
+
+
+
+
+
